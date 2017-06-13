@@ -9,7 +9,7 @@
 ## TUTORIAL 1A
 
 ***
-1. Create a Scala project In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project
+**1. Create a Scala project In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project**
 
 I have created a sample scala project by installing the Intellij. The following screenshot depicts the project creation.
 
@@ -21,7 +21,7 @@ In the build.sbt file I have added the dependency.I have added the fs2-co and fs
 
 Below screenshot depicts the sample scala code which performs the I/O operations using the function calls.![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1A/documentation/scala1.png)
 
-2. Create a Python projectIn PyCharm using Python. Add any library to Python Interpreter and use it in your project
+**2. Create a Python projectIn PyCharm using Python. Add any library to Python Interpreter and use it in your project**
 
 I have created the python project in the pycharm environment.Below screenshot shows the python intepreter in the pycharm environment.
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1A/documentation/Selection_010.png)
@@ -30,26 +30,27 @@ Below screenshot shows the sample python project which contains the class and sa
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1A/documentation/python.png)
 
-3. Create GitHub Account.
+**3. Create GitHub Account.**
 
 Created the github account with name CS5560sowmyaLabassignment and pushed the screenshots in the documentation folder and the sources codes in the source folder.
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1A/documentation/github.png)
 
-4. Create ZenHub Tool Account.
+**4. Create ZenHub Tool Account.**
 
-a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
+**a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.**
 
 created the 6 issues and 3 milestones and the below screenshots shows the same.
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1A/documentation/issue1.png)
+
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1A/documentation/boards.png)
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1A/documentation/milestone.png)
 
 
-b. Add some useful information about your project from analytics graph to Wiki Page.
+**b.Add some useful information about your project from analytics graph to Wiki Page.**
 
 The below screenshots shows the graphs for the 3 milestones created.
 
