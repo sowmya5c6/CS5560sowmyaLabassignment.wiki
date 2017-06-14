@@ -1,6 +1,6 @@
 ### sowmya yalamanchili
 
-### class id:91
+### class id:30
 
 # CS5560 Knowledge Discovery Management
 
