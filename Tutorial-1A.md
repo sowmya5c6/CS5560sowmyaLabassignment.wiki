@@ -1,4 +1,4 @@
-### sowmya yalamanchili
+### Name:Sowmya Yalamanchili
 
 ### class id:30
 
@@ -9,6 +9,26 @@
 ## TUTORIAL 1A
 
 ***
+
+**Software Used**:Intellij,Pycharm
+
+***
+
+
+**Intellij:**
+
+IntelliJ IDEA (pronounced /ɪnˈtɛlɪdʒeɪ aɪˈdiə/) is a Java integrated development environment (IDE) for developing computer software. It is developed by JetBrains (formerly known as IntelliJ), and is available as an Apache 2 Licensed community edition.
+
+**Pcharm:**
+
+PyCharm is an Integrated Development Environment (IDE) used in computer programming, specifically for the Python language. It is developed by the Czech company JetBrains.[2] It provides code analysis, a graphical debugger, an integrated unit tester, integration with version control systems (VCSes), and supports web development with Django.
+
+PyCharm is cross-platform, with Windows, macOS and Linux versions. The Community Edition is released under the Apache License,[3] and there is also Professional Edition released under a proprietary license - this has extra features
+
+***
+
+
+
 **1. Create a Scala project In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project**
 
 I have created a sample scala project by installing the Intellij. The following screenshot depicts the project creation.
