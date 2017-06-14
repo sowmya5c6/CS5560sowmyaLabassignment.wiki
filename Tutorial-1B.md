@@ -1,4 +1,4 @@
-## Name:sowmya yalamanchili
+## Name:Sowmya Yalamanchili
 
 ## class id:30
 
@@ -75,7 +75,7 @@ I have taken a sample data set from the business domain and applied the basic NL
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(324).png)
 
-The data set is read using the Fileinputstream and each and performed NLP on every line in the data set.
+The data set is read using the FileInputStream and each and performed NLP on every line in the data set.
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(325).png)
 
