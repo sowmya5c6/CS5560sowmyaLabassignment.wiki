@@ -28,7 +28,9 @@ c. Co-reference resolution system
 
 The following screenshots shows the various NLP operations that were performed for the first string.
 
+
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(328).png)
+
 
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(326).png)
@@ -55,7 +57,9 @@ The following screenshots shows the various NLP operations that were performed f
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(329).png)
 
 
+
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(331).png)
+
 
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(332).png)
