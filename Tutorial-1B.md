@@ -20,11 +20,22 @@
 
 **NLP Tasks:**
 
-a. Part-of-speech (POS) tagger 
+**a. Part-of-speech (POS) tagger** 
 
-b. Named entity recognizer (NER) 
+output:
 
-c. Co-reference resolution system
+(The,DT),(dog,NN),(saw,VB),(John,NN),(in,IN),(the,DT),(park,NN)
+
+**b. Named entity recognizer (NER)** 
+
+park--Location
+John--Person
+dog--Animal
+
+**c. Co-reference resolution system**
+
+saw--park were coreferential entities.
+
 
 The following screenshots shows the various NLP operations that were performed for the first string.
 
@@ -42,12 +53,18 @@ The following screenshots shows the various NLP operations that were performed f
 
 **NLP Tasks:**
 
-a. Part-of-speech (POS) tagger 
+**a. Part-of-speech (POS) tagger **
 
-b. Named entity recognizer (NER) 
+(the,DT),(little,ADJ),(bear,NNP),(saw,VBD),(the,DT),(fine,JJ),(fat,JJ),(trout,NNS),(in,IN),(the,DT),(rocky,JJ),(brook,NN)
 
-c. Co-reference resolution system
+**b. Named entity recognizer (NER)** 
 
+bear--Animal
+brook--Place
+
+**c. Co-reference resolution system**
+
+saw--trout
 
 The following screenshots shows the various NLP operations that were performed for the second string.
 
