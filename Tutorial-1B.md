@@ -73,5 +73,19 @@ d. Sentiment Analysis
 
 I have taken a sample data set from the business domain and applied the basic NLP operations on that data.The output will be as the sample screenshots below.
 
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(324).png)
 
-***
+The data set is read using the Fileinputstream and each and performed NLP on every line in the data set.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(325).png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationNLP/Screenshot%20(323).png)
+
+Sentiment analysis is also done on the data present in the dataset.File is being read and each and every sentence is analysed and calculated the sentiment for every sentence as shown in the below screenshots.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationsentimentanalysis/Screenshot%20(319).png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationsentimentanalysis/Screenshot%20(320).png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial1B/documentation/documentationsentimentanalysis/Screenshot%20(321).png)
