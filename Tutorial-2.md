@@ -14,8 +14,7 @@
 ***
 ### 1.In Class Question
 
-**Generate the output (changes or transformations in the data) manually when the **
-**following Spark tasks are applied on the input text. Show your output in details.**
+**Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.**
 
 **Input**
 
@@ -46,7 +45,9 @@ Output:  notice o/p is flattened out in a single list
 
 The below screenshot depicts the output of the map and flatmap functions for the given input.
 
-b.Map Reduce
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/3.jpg)
+
+### b.Map Reduce
 
 MapReduce is a core component of the Apache Hadoop software framework.
 
@@ -55,8 +56,61 @@ Hadoop enables resilient, distributed processing of massive unstructured data se
 
 The below screenshot depicts the output of the mapreduce functions for the given input.
 
-c.Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/2.jpg)
+
+### c.Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
 
 
 
 The below screenshot depicts the output of the mapreduce functions for the given input which are group by the starting letter.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/1.jpg)
+
+
+***
+
+**2.In Class Question**
+
+**Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).**
+
+a.Write a function Fin Java using CoreNLP to extract Lemmatized Words 
+
+b.Call the function F from a SparkTransformationfunction
+
+c.Use 1 (c) diagram to guide the rest of the task.An example of this task is shown below:
+
+Input:
+This is a question answering system. The question is from Quora.
+
+Output:
+T=> This, The
+
+A => a, answer
+
+I => is
+
+Q => question, Quora
+
+S => system
+
+F => from
+
+Note that the lemmatized word of answering is answer.
+
+
+***
+
+**3.Take home Question**
+
+**Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.**
+
+Spark Implementation for Step III in the above diagram (How to process the Data)
+
+i.For Step III, Part 1 Reading Dataset: Use spark methods to read the dataset. (Hint: 
+Check Tutorial 2B ppt)
+
+ii.For Step III, Part 2 Processing Dataset:Use the spark’s transformation and actions to call the coreNLP function.
+
+***
+
+**Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.**
