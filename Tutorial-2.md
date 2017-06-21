@@ -110,14 +110,14 @@ F => from
 
 Note that the lemmatized word of answering is answer.
 
-Below screeshot depicts the usage of the grouby keyword in the spark to group the words based on the starting letter.
+Below screeshot depicts the usage of the groupby keyword in the spark to group the words based on the starting letter.
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial22.png)
 
 
 
 
-![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/pic2.png)
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/pic4.png)
 
 
 
