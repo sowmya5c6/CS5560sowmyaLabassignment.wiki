@@ -75,7 +75,19 @@ The below screenshot depicts the output of the mapreduce functions for the given
 
 a.Write a function Fin Java using CoreNLP to extract Lemmatized Words 
 
+Below function shows the output of the lemmatized function which was applied to the text mentioned as input.
+
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial21.png)
+
+
 b.Call the function F from a SparkTransformationfunction
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial21.png)
+
+
 
 c.Use 1 (c) diagram to guide the rest of the task.An example of this task is shown below:
 
@@ -97,6 +109,17 @@ F => from
 
 Note that the lemmatized word of answering is answer.
 
+Below screeshot depicts the usage of the grouby keyword in the spark to group the words based on the starting letter.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial22.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial21.png)
+
+
+
+
+
 
 ***
 
@@ -109,7 +132,33 @@ Spark Implementation for Step III in the above diagram (How to process the Data)
 i.For Step III, Part 1 Reading Dataset: Use spark methods to read the dataset. (Hint: 
 Check Tutorial 2B ppt)
 
+I have taken the dataset from the BBC business domain and read the dataset using the spark method as shown below.I have written code in the java and converted the file to RDD and read each line in the RDD.The below screenshot depicts the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial24.png)
+
+
+
+
 ii.For Step III, Part 2 Processing Dataset:Use the spark’s transformation and actions to call the coreNLP function.
+
+I have applied the NLP operations on the data set and used the spark functions.The below screenshot depicts the result of the NLP opeartions.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial25.png)
+
+I have used the two spark actions as shown in the screenshot.The two actions are groupby and collect.Groupby will group the words based on its starting letter and the collect will print the pairs.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial26.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial27.png)
+
+
+
+I have taken the output of the text which was after the NLP and used that for the question and answering part.The below screenshot shows the same.
+
+
+
+
 
 ***
 
