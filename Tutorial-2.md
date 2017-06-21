@@ -140,7 +140,7 @@ I have taken the dataset from the BBC business domain and read the dataset using
 
 ii.For Step III, Part 2 Processing Dataset:Use the spark’s transformation and actions to call the coreNLP function.
 
-I have applied the NLP operations on the data set and used the spark functions.The below screenshot depicts the result of the NLP opeartions.
+I have applied the NLP operations on the data set and used the spark functions.The below screenshot depicts the result of the NLP operations.
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial25.png)
 
@@ -151,6 +151,27 @@ I have used the two spark actions as shown in the screenshot.The two actions are
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial27.png)
 
+I have taken the output of the lemma words and saved it in a text file and passed that text file as input to the word count program which implements map,flatmap and reduce and the number of words appeared came as an output.Hence 2 spark Transformations are also used.The below screnshots will indicate those.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial31.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial32.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial33.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial34.png)
+
+
+
+
+
+
+
+
+
+
 
 
 I have taken the output of the text which was after the NLP and used that for the question and answering part.The below screenshot shows the same.
@@ -159,6 +180,7 @@ I have taken the output of the text which was after the NLP and used that for th
 
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial29.png)
+
 
 
 ***
