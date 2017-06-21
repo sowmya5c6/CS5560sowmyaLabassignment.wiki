@@ -186,3 +186,6 @@ I have taken the output of the text which was after the NLP and used that for th
 ***
 
 **Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/pic.jpg)
+
