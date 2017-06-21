@@ -79,14 +79,15 @@ Below function shows the output of the lemmatized function which was applied to 
 
 
 
-![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial21.png)
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/pic2.png)
+
 
 
 b.Call the function F from a SparkTransformationfunction
 
 
-![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial21.png)
 
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/pic3.png)
 
 
 c.Use 1 (c) diagram to guide the rest of the task.An example of this task is shown below:
@@ -114,8 +115,9 @@ Below screeshot depicts the usage of the grouby keyword in the spark to group th
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial22.png)
 
 
-![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial21.png)
 
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/pic2.png)
 
 
 
