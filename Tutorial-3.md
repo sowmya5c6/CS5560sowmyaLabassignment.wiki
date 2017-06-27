@@ -54,9 +54,22 @@ Doc#4: The little bear caught a fish in the rocky brook.
 
 **a.Find out the top TF-IDF words for the above input.**
 
+The below screenshot shows the top tf-idf words for the input above.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/new%20doc%202017-06-26%2007.36.49_1.jpg) 
+
+
 **b.Find out the top TF-IDF words for the lemmatized input.**
 
+The below screenshot depicts the top tf-idf words for the lemmatized input.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/new%20doc%202017-06-26%2007.36.49_2.jpg)
+
 **c.Find out the top TF-IDF words for the n-gram based input.**
+
+The below screenshot depicts the top tf-idf words for the N-Gram input.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/new%20doc%202017-06-26%2007.36.49_3.jpg)
 
 ***
 
@@ -72,9 +85,30 @@ Doc#4: The little bear caught a fish in the rocky brook.
 
 **b.Try with Lemmatization**
 
+Below is the screenshots for the implementation of tf-idf words which were given as input to the word2vec.I have taken my dataset and generated the results.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/tf-idf1.png)
+
+The below screenshot shows that I have applied the lemmatization to the input dataset and then for those applied the tf-idf and word2vec
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/tf-idf2.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/tf-idf3.png)
+
+I have taken the output of the top tf-idf words into the file and gave those to the word2vec input.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/tf-idf4.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/tf-idf5.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/tfidf6.png)
+
+
 **c.Try with NGrams**
 
 Compare the results from (a) , (b) and (c) 
+
+I think giving the n-gram input to the tf-idf and then the tf-idf output to the input of word2vec is the optimal solution and it will retrieve the best answers for the questions.
 
 ***
 
