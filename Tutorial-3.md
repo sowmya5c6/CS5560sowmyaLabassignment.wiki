@@ -145,7 +145,13 @@ Performing NGRAM on the input data and and that output was given to tf-idf and t
 **Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial2. Question Answering system should be able to enrich the questionsand answers based TF-**
 **IDF, W2V and N-Gram approaches. Use the diagram to guide you.**
 
-The below
+I have taken the output of the text which was after the NLP and used that for the question and answering part.The below screenshot shows the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial28.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial2/documentation/tutorial29.png)
+
 
 
 
