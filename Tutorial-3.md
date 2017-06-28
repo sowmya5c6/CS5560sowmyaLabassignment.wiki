@@ -83,6 +83,14 @@ The below screenshot depicts the top tf-idf words for the N-Gram input.
 
 **a.Try without NLP**
 
+The below screenshots will depicts the tf-idf words with out Nlp which were given as input to the word2vec.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/wnlp1.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/wnlp2.png)
+
+
+
 **b.Try with Lemmatization**
 
 Below is the screenshots for the implementation of tf-idf words which were given as input to the word2vec.I have taken my dataset and generated the results.
