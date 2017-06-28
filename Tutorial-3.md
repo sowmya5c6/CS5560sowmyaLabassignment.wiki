@@ -106,9 +106,21 @@ I have taken the output of the top tf-idf words into the file and gave those to 
 
 **c.Try with NGrams**
 
-Compare the results from (a) , (b) and (c) 
+In this I have taken the dataset and passed as input to NGRAM and made the entire file in bigram and the bigram input is passed to the tf-idf and from them found the top words and those were passed to the w2vec.The following screenshots will depict the same.
 
-I think giving the n-gram input to the tf-idf and then the tf-idf output to the input of word2vec is the optimal solution and it will retrieve the best answers for the questions.
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/ngram1.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/ngram2.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/ngram3.png)
+
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/ngram4.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial3/documentation/ngram5.png)
+
+Performing NGRAM on the input data and and that output was given to tf-idf and then the tf-idf output to the input of word2vec is the optimal solution and it will retrieve the best answers for the questions.
 
 ***
 
