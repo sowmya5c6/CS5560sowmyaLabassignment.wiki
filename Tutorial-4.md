@@ -142,3 +142,30 @@ The output is stored in the output file as shown below.
 **c.Use WordNet and LDA to enhance the answers and reformulate or group questions**
 
 **Question Answering system should be able to enrich the questions and answers based OpenIE,WordNet and LDA approaches. Use the diagram to guide you.**
+
+Applied the openIE on the dataset and taken questions from the command line and applied the NLP on the questions and then extracted the relevant answers according to the openIE triplets.The below screenshots will depict the same.
+
+**Question1:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ques1.png)
+
+**Answer1:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ans1.png)
+
+**Question2:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ques2.png)
+
+**Answer2:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ans2.png)
+
+
+**Question3:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ques3.png)
+
+**Answer3:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ans3.png)
