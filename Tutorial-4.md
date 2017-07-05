@@ -54,25 +54,84 @@ In natural language processing, latent Dirichlet allocation (LDA) is a generativ
 
 **a.Extract Triplets using OpenIE**
 
+I have taken my dataset regarding the wiki and passed as input to the openIE program and extracted the triplets for my dataset.The below screenshots will depict the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/openie1.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/openie2.png)
+
+
 **b.Extract Semantic Meaning using ConceptNet**
 
+I have taken my dataset and applied NLP on my dataset and extracted the lemmatized words and passed it as input to the conceptnet program and the below screenshot will depict the output from the program.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/concept1.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/concept2.png)
+
+
+
+
+
 **c.Extract Synonyms using WordNet**
+
+Applied the NLP operation on the dataset I have choosen regarding the wiki domain and found the synonyms of all the lemmatized words.Please find the screenshot below which shows the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/syn1.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/syn2.png)
+
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/syn3.png)
+
 
 **d.Group the Data into LDA in below given pipeline and compare results**
 
 **i.Data=>LDA**
 
+Choosed the dataset regarding the wiki domain and applied the LDA opeartion on the dataset and extracted the topics.The below screenshot will depicts the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/Selection_013.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/lda22.png)
+
+
 **ii.Data=> NLP =>LDA**
+
+Applied the Lemmatized NLP operation on the dataset and further LDA is applied on top of it and extracted the topics for the dataset.The below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/Selection_012.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/lda23.png)
+
 
 **iii.Data=>NLP=>StopWord=>LDA**
 
-**iv.Data=>NLP=>StopWord=>TFIDF=>LDA**
+Applied the Lemmatized operation on the dataset and further removed the stopwords from the output was which was given as input to the LDA function and extracted the topics and words relevant to those topics as shown in the screenshot below.
 
-**Report your insights on each of the task.**
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/Selection_012.png)
 
-***
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/lda12.png)
 
-## 2.Take home Question
+**iV.Data=>NLP=>StopWord=>TFIDF=>LDA**
+
+Applied the Lemmatized operation on the dataset and further removed the stopwords from the output and performed the TFIDF operation and which was given as input to the LDA function and extracted the topics and words relevant to those topics as shown in the screenshot below.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/lda1.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/lda2.png)
+
+The output is stored in the output file as shown below.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/lda3.png)
+
+
+
+### 2.Take home Question
+
 
 **Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial3.**
 
