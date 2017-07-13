@@ -82,39 +82,122 @@ I have passed the input as my dataset and then had the below screenshot as the o
  
 **Comparision**
 
+The training time for the kmeans algorithm is pretty less than lda while as the processing time is more when compared to lda and here in kmeans it calculates the mean of the cluster and asigns the various points which are closer to the mean which makes the processing time high.
+
+**1)FV1: Data => NLP => TF => Feature Vector**
+
+I have passed the input as my dataset and passed that to the naivebias algorithm after applying the NLP on the dataset and then TF to it.The below screenshot will depict the feature vector for it.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/tf.png)
+
 
 **2)FV2: Data => NLP => TFIDF => Feature Vector**
 
+I have passed the input as my dataset and passed that to the naivebias algorithm after applying the NLP on the dataset and then TFIDF to it.The below screenshot will depict the feature vector for it.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/nlptfidf.png)
+
+
 **3)FV3: Data => TFIDF  => Feature Vector**
+
+I have passed the input as my dataset and passed that to the naivebias algorithm after applying the the TFIDF to it.The below screenshot will depict the feature vector for it.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/nonlp.png)
+
+
 
 **d.Conduct and compare the followingClassification Algorithms using different feature vectors (FV1, FV2, FV3)**
 
-**1)Random Forest**
+**1)Naive Bayes**
 
  **1)FV1: Data => NLP => TF==> Feature Vector**
 
+Passed my dataset to the Naive Bayes classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/nb21.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/nb22.png)
+
  **2)FV2: Data => NLP => TFIDF => Feature Vector**
+
+Passed my dataset to the Naive Bayes classification algorithm after applying the NLP and TF and then IDF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/nb11.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/nb12.png)
 
  **3)FV3: Data => TFIDF  => Feature Vector**
 
-**2)Naïve Bayes**
+Passed my dataset to the Naive Bayes classification algorithm after applying  TFIDF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/naivenlp.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/naivenlp1.png)
+
+
+**2)Random Forest**
 
  **1)FV1: Data => NLP => TF==> Feature Vector**
 
+Passed my dataset to the randomforest classification algorithm after applying  TFIDF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/rf21.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/rf22.png)
+
+
+
  **2)FV2: Data => NLP => TFIDF => Feature Vector**
 
+Passed my dataset to the randomforest classification algorithm after applying  TFIDF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/rf1.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/rf12.png)
+
+
  **3)FV3: Data => TFIDF  => Feature Vector**
+
+Passed my dataset to the randomforest classification algorithm after applying  TFIDF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/randomnlp.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/randomnlp1.png)
 
 **3)Decision Tree**
 
 
  **1)FV1: Data => NLP => TF==> Feature Vector**
 
- **2)FV2: Data => NLP => TFIDF => Feature Vector**
+Passed my dataset to the decision tree classification algorithm after applying  TFIDF on it the below screenshot will show the same.
 
- **3)FV3: Data => TFIDF  => Feature Vector**
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/dt22.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/dt23.png)
+
+
+**2)FV2: Data => NLP => TFIDF => Feature Vector**
+
+Passed my dataset to the decision tree classification algorithm after applying  TFIDF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/dt2.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/dt21.png)
+
+
+**3)FV3: Data => TFIDF  => Feature Vector**
+
+Passed my dataset to the decision tree classification algorithm after applying  TFIDF on it the below screenshot will show the same.**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/decisionnlp.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/decisionnlp1.png)
+
+
 
 **Report your insights on each of the task.**
+
+By the above screenshots it is observed that for any classification algorithm used the accuracy is high in case of nlp and tf applied to it.When we apply nlp and tfidf when compared to data and tfidf the accuracy is low.
 
 ***
 
