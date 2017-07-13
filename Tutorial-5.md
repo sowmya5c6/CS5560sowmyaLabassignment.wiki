@@ -66,12 +66,23 @@ Random forests or random decision forests[1][2] are an ensemble learning method 
 
 **a.Dataset:Your own dataset**
 
+I have taken my own dataset regarding the news and made it into different folders and inside each folder kept the data regarding in the form of the text files and then passed as input to various algorithms.
+
 **b.Conduct  and compare K-Means vs LDA**
 
-**c.Conduct and compare Different Feature Vectors**
+I have passed the input as my dataset and then had the below screenshot as the output from the K-Means algorithm
 
-**1)FV1: Data => NLP => TF==> Feature Vector**
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/kmean1.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/kmean2.png)
+
+I have passed the input as my dataset and then had the below screenshot as the output from the LDA algorithm
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/ldatut5.png)*
  
+**Comparision**
+
+
 **2)FV2: Data => NLP => TFIDF => Feature Vector**
 
 **3)FV3: Data => TFIDF  => Feature Vector**
