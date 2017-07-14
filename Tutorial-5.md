@@ -225,31 +225,69 @@ By the above screenshots it is observed that for any classification algorithm us
 
 **7)Science&Mathematics**
 
+I have taken my dataset regarding the science in one folder and the yahoo data set for the science and kept in another folder and performed the clustering and clasification algorithms.
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/data.png)
+
+
+
 ***
 
 **b.Report on the results on clustering your questions/answers datasets:  K-Means vs LDA**
 
 **Using yahoo dataset**
 
-**c.Report on the results on the different Feature Vectors used in classification on your questions/answers datasets**
+The below screenshot depicts the kmean output.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/kmean.png)
+
+The below screenshot depicts the lda output.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/lda.png)
 
 **1)FV1: Data => NLP => TF==> Feature Vector**
 
+The screenshot shows the implementation of the above feature vector.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/nlp123.png)
+
+
 **2)FV2: Data => NLP => TFIDF => Feature Vector**
+
+The screenshot shows the implementation of the above feature vector.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/tf.png)
+
 
 **3)FV3: Data => TFIDF  => Feature Vector**
 
-**d.Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)**
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/yahoonnlp.png)
+
+comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)**
 
 **1)Random Forest**
+
 
 **Using yahoo dataset**
 
 **1)FV1: Data => NLP => TF==> Feature Vector**
 
-**2)FV2: Data => NLP => TFIDF => Feature Vector**
+Passed my dataset to the random forest classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/randomtf.png)
+
+**2)FV1: Data => NLP => TFIDF=> Feature Vector**
+
+Passed my dataset to the random forest classificatiolgorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/rf.png)
 
 **3)FV3: Data => TFIDF  => Feature Vector**
+
+Passed my dataset to the random forest classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/rf.png)
 
 **2)Naïve Bayes**
 
@@ -257,9 +295,21 @@ By the above screenshots it is observed that for any classification algorithm us
 
 **1)FV1: Data => NLP => TF==> Feature Vector**
 
+Passed my dataset to the naive bayes classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/yahoonaivetf.png)
+
 **2)FV2: Data => NLP => TFIDF => Feature Vector**
 
+Passed my dataset to the random forest classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/yahoonaive.png)
+
 **3)FV3: Data => TFIDF  => Feature Vector**
+
+Passed my dataset to the random forest classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/yahoonaive.png)
 
 **3)Decision Tree**
 
@@ -267,9 +317,55 @@ By the above screenshots it is observed that for any classification algorithm us
 
 **1)FV1: Data => NLP => TF==> Feature Vector**
 
+Passed my dataset to the decision tree classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/dtt2.png)
+
 **2)FV2: Data => NLP => TFIDF => Feature Vector**
+
+Passed my dataset to the decision tree classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/dt3.png)
+
 
 **3)FV3: Data => TFIDF  => Feature Vector**
 
+Passed my dataset to the decision tree classification algorithm after applying the NLP and TF on it the below screenshot will show the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/dt3.png)
 
 **e.Report your insights on each of the task.**
+
+Using the dataset with NLP and then TF and then applying any algorithm will improve the accuracy.
+
+***
+
+Question and Answering
+
+***
+
+**Question1:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ques1.png)
+
+**Answer1:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ans1.png)
+
+**Question2:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ques2.png)
+
+**Answer2:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ans2.png)
+
+
+**Question3:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ques3.png)
+
+**Answer3:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial4/documentation/ans3.png)
+
