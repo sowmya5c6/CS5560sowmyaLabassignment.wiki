@@ -130,6 +130,10 @@ created the individuals under the person class as well under other classes and a
 
 ### b.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled).
 
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/yh2.png)
+
+
+
 ***
 
 
@@ -162,3 +166,9 @@ Created 5 informative queries on my dataset and the below screenshots will displ
 The below screenshot depicts the ontology for the dataset
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d4.png)
+
+For Yahoo dataset
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/yh.png)
+
+
