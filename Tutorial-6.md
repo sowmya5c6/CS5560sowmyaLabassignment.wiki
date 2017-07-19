@@ -120,16 +120,45 @@ Created the subclasses for the classes
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d2.png)
 
-created the individuals under the person class as well under other classes and also the data properties and object properties as well
+created the individuals under the person class as well under other classes and also the data properties,object properties and eqivalent classes as well as shown in the screenshot.
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d3.png)
 
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d13.png)
 
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d14.png)
 
 ### b.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled).
 
+***
+
+
 ### ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
+
+Created the <subject predicate object> relationhips using the object properties for my dataset and populated as shown below.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d8.png)
+
+***
+
+
 
 ### iii.Formulate 5 valid and informative queries and execute them. Report the results
 
+Created 5 informative queries on my dataset and the below screenshots will display the outputs of the queries executed.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d5.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d6.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d9.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d11.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d12.png)
+
 ### Visualize ontologies and report them from (i) and (ii) questions
+
+The below screenshot depicts the ontology for the dataset
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d4.png)
