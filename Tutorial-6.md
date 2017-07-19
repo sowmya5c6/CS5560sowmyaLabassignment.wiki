@@ -43,15 +43,65 @@ The first version[1][2] was published by the World-Wide Web Consortium (W3C) in 
 
 ### i.Create Equivalent Classes for all possible classes
 
+I have created the ontology for the family which contains person ethnicity and gender classes which may have subclasses for person as daughter,son etc.I have created the equivalent subclasses for the daughter,father,african and asian subclasses.The below screenshots will depict the same.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p1.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p5.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p6.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p8.png)
+
+***
+
+
 ### ii.Add additional details to the object properties which don’t have domain or range specified
+
+The below screenshot will depict the additional details for the object properties which do not have the domain and range specified.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p10.png)
+
+***
+
 
 ### iii.Under the Ethnicity Class, create at least 3 subclasses and 2 object properties
 
+I have created the 3 subclasses under the class Ethnicity which are african,american and asian. I have created 2 object properties for those as shown in the screenshot below.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p2.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p4.png)
+
+***
+
+
 ### iv.Add 5 individuals to the Ontology
+
+I have added 5 individuals to the person class as shown in the below mentioned screenshot.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p7.png)
+
+
+***
+
 
 ### v.Perform SPARQL queries based on your new object properties
 
+The below screenshots will depict the results of the queries performed on the family ontology dataset
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p9.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d10.png)
+
+***
+
+
 ### Visualize ontologies and report them from (i),(ii),(iii)and(iv)questions
+
+The below screenshot shows the complete visualization of the family ontology
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/p11.png)
 
 ***
 
@@ -60,9 +110,23 @@ The first version[1][2] was published by the World-Wide Web Consortium (W3C) in 
 ### i.Design your own ontology (classes, hierarchy, object and data properties) based one of categories from
 
 
-**a.Your own data**
+### a.Your own data
 
-**b.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled).** 
+I have taken my dataset from domain wiki which contains the detail information about the obama.I have created the knowledge graph using protege for my dataset.I have taken the below classes as shown in the screenshot below.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d1.png)
+
+Created the subclasses for the classes
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d2.png)
+
+created the individuals under the person class as well under other classes and also the data properties and object properties as well
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial6/documentation/d3.png)
+
+
+
+### b.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled).
 
 ### ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
 
