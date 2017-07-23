@@ -1,1 +1,96 @@
-cs5560
+### Name:Sowmya Yalamanchili
+
+### class id:30
+
+***
+
+
+# CS5560 Knowledge Discovery Management
+
+***
+
+
+## TUTORIAL 6
+
+***
+
+
+**Environment Used:** Protege
+
+***
+
+**Ontology**
+
+Ontology is the philosophical study of the nature of being, becoming, existence and/or reality, as well as the basic categories of being and their relations.[1] Traditionally listed as a part of the major branch of philosophy known as metaphysics, ontology often deals with questions concerning what entities exist or may be said to exist and how such entities may be grouped, related within a hierarchy, and subdivided according to similarities and differences. Although ontology as a philosophical enterprise is highly hypothetical, it also has practical application in information science and technology, such as ontology engineering.
+
+**OWL**
+
+The W3C Web Ontology Language (OWL) is a Semantic Web language designed to represent rich and complex knowledge about things, groups of things, and relations between things. OWL is a computational logic-based language such that knowledge expressed in OWL can be exploited by computer programs, e.g., to verify the consistency of that knowledge or to make implicit knowledge explicit. OWL documents, known as ontologies, can be published in the World Wide Web and may refer to or be referred from other OWL ontologies. OWL is part of the W3C’s Semantic Web technology stack, which includes RDF, RDFS, SPARQL, etc. 
+
+**RDF Schema**
+
+RDF Schema (Resource Description Framework Schema, variously abbreviated as RDFS, RDF(S), RDF-S, or RDF/S) is a set of classes with certain properties using the RDF extensible knowledge representation data model, providing basic elements for the description of ontologies, otherwise called RDF vocabularies, intended to structure RDF resources. These resources can be saved in a triplestore to reach them with the query language SPARQL.
+
+The first version[1][2] was published by the World-Wide Web Consortium (W3C) in April 1998, and the final[3] W3C recommendation was released in February 2004. Many RDFS components are included in the more expressive Web Ontology Language (OWL).
+
+
+***
+
+## 1.In Class Question
+
+**Generate a knowledge graph (ontology learning) as explained in tutorial in the following manner.**
+
+### i.Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing atleast 5 classes
+
+***
+
+### ii.Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties)
+
+***
+
+### iii.Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances)
+
+***
+
+### iv.Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program.
+
+***
+
+### v.Design at least 5 questions and  execute the DL queries with your new knowledge graph
+
+***
+
+### vi.Visualize ontologies and report about your results/observations from the steps 1-5
+
+***
+
+## 2.Take Home Question
+
+### i.Design your own ontology (classes, hierarchy, object and data properties) based on two datasets from the following datasets
+
+**a.Your own data**
+
+**b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/**
+
+**c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test data contains 1,874 questions that are unlabeled).**
+
+***
+
+ii.Automatically create a set of individuals and  triplets from your dataset based on classes 
+and properties in your ontology
+
+***
+
+iii.Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results
+
+***
+
+iv.Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3(at least 3 categories)
+
+***
+
+
+
+Visualize ontologies and report your results and observations on  (i), (ii), (iii), (iv) questions
+
+***
