@@ -76,21 +76,21 @@ The first version[1][2] was published by the World-Wide Web Consortium (W3C) in 
 
 ***
 
-ii.Automatically create a set of individuals and  triplets from your dataset based on classes 
-and properties in your ontology
+### ii.Automatically create a set of individuals and  triplets from your dataset based on classes 
+### and properties in your ontology
 
 ***
 
-iii.Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results
+### iii.Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results
 
 ***
 
-iv.Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3(at least 3 categories)
+### iv.Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3(at least 3 categories)
 
 ***
 
 
 
-Visualize ontologies and report your results and observations on  (i), (ii), (iii), (iv) questions
+### Visualize ontologies and report your results and observations on  (i), (ii), (iii), (iv) questions
 
 ***
