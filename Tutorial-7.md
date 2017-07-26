@@ -42,6 +42,12 @@ The first version[1][2] was published by the World-Wide Web Consortium (W3C) in 
 
 ### i.Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing atleast 5 classes
 
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/71.png)
+
+I have taken my dataset and then I have passed the dataset and generated the triplets using openie and the wordnet and then created the classes based on the rules.The below screenshot will depicts the same.
+
+
+
 ***
 
 ### ii.Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties)
