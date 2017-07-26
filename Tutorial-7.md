@@ -180,6 +180,29 @@ The below screenshots will depicts the creation of the object properties,data pr
 
 ### iii.Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results
 
+The following screenshots will depicts the 10 DL queries that were applied to our dataset.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/111.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/222.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/333.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/444.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/555.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/666.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/777.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/888.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/999.png)
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/last.png)
+
+
 ***
 
 ### iv.Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3(at least 3 categories)
