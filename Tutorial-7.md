@@ -81,6 +81,12 @@ I have created the data and object properties and the below screenshots will sho
 
 ### iii.Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances)
 
+Super Bowl 50 was an American football game to determine the champion of the National Football League (NFL) for the 2015 season.
+The American Football Conference (AFC) champion Denver Broncos defeated the National Football Conference (NFC) champion Carolina Panthers 24–10 to earn their third Super Bowl title.
+The game was played on February 7, 2016, at Levi's Stadium in the San Francisco Bay Area at Santa Clara, California.
+As this was the 50th Super Bowl, the league emphasized the "golden anniversary" with various gold-themed initiatives, as well as temporarily suspending the tradition of naming each Super Bowl game with Roman numerals (under which the game would have been known as "Super Bowl L"), so that the logo could prominently feature the Arabic numerals 50.
+The Panthers finished the regular season with a 15–1 record, and quarterback Cam Newton was named the NFL Most Valuable Player (MVP). They defeated the Arizona Cardinals 49–15 in the NFC Championship Game and advanced to their second Super Bowl appearance since the franchise was founded in 1995. The Broncos finished the regular season with a 12–4 record, and denied the New England Patriots a chance to defend their title from Super Bowl XLIX by defeating them 20–18 in the AFC Championship Game. They joined the Patriots, Dallas Cowboys, and Pittsburgh Steelers as one of four teams that have made eight appearances in the Super Bowl.
+
 ***
 
 ### iv.Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program.
@@ -138,14 +144,37 @@ I have taken the 2 datasets from the domain schools one from stanford data and t
 
 **Stanford Data representing the Private Schools:**
 
-
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/squad.png)
 
 **Yahoo Dataset Representing the Education domain:**
 
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/yahoodata.png)
+
+
+
 ***
 
-### ii.Automatically create a set of individuals and  triplets from your dataset based on classes 
-### and properties in your ontology
+### ii.Automatically create a set of individuals and  triplets from your dataset based on classes and properties in your ontology
+
+The below screenshots will depicts the creation of the object properties,data properties,individuals and triplets for the dataset specified.
+
+**Object Properties:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/22.png)
+
+**Data Properties:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/33.png)
+
+**Individuals:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/44.png)
+
+
+**Triplets:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/11.png)
+
 
 ***
 
@@ -155,10 +184,35 @@ I have taken the 2 datasets from the domain schools one from stanford data and t
 
 ### iv.Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets at https://umkc.box.com/s/4cvpv05cxets8jb2t5qf5vqvwoyrgxe3(at least 3 categories)
 
+The below screenshots will depicts the output of the machine learning tasks
+
+Naive Bayes:
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/naivenlp1.png)
+
+
+Random Forest:
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/rf.png)
+
+
+
+Decision tree: 
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial5/documentation/dt1.png)
+
+
+
 ***
 
 
 
 ### Visualize ontologies and report your results and observations on  (i), (ii), (iii), (iv) questions
+
+The below screenshot will depcits the ontology that was visualized using the webowl plugin.
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/eduowl.png)
+
+
 
 ***
