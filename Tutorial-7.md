@@ -10,7 +10,7 @@
 ***
 
 
-## TUTORIAL 6
+## TUTORIAL 7
 
 ***
 
@@ -33,6 +33,16 @@ RDF Schema (Resource Description Framework Schema, variously abbreviated as RDFS
 
 The first version[1][2] was published by the World-Wide Web Consortium (W3C) in April 1998, and the final[3] W3C recommendation was released in February 2004. Many RDFS components are included in the more expressive Web Ontology Language (OWL).
 
+**SPARQL**
+
+SPARQL (pronounced "sparkle", a recursive acronym[2] for SPARQL Protocol and RDF Query Language) is an RDF query language, that is, a semantic query language for databases, able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.[3][4] It was made a standard by the RDF Data Access Working Group (DAWG) of the World Wide Web Consortium, and is recognized as one of the key technologies of the semantic web.[citation needed] On 15 January 2008, SPARQL 1.0 became an official W3C Recommendation,[5][6] and SPARQL 1.1 in March, 2013.[7]
+
+SPARQL allows for a query to consist of triple patterns, conjunctions, disjunctions, and optional patterns.
+
+
+**DL**
+The DL Query tab provides a powerful and easy-to-use feature for searching a classified ontology. It comes with the standard distribution of Protégé Desktop (versions 4, 5 and above), both as a tab and also as a view widget that can be positioned into any other tab. The query language (class expression) supported by the plugin is based on the Manchester OWL syntax, a user-friendly syntax for OWL DL that is fundamentally based on collecting all information about a particular class, property, or individual into a single construct, called a frame.
+
 
 ***
 
@@ -42,15 +52,29 @@ The first version[1][2] was published by the World-Wide Web Consortium (W3C) in 
 
 ### i.Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing atleast 5 classes
 
+I have taken my dataset regarding the superbowl football game and then I have passed the dataset and generated the triplets using openie and the wordnet and then created the classes based on the rules.The below screenshot will depicts the same.
+
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/71.png)
-
-I have taken my dataset and then I have passed the dataset and generated the triplets using openie and the wordnet and then created the classes based on the rules.The below screenshot will depicts the same.
-
-
 
 ***
 
 ### ii.Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties)
+
+I have created the data and object properties and the below screenshots will show the result of the output of the various properties and individuals.
+
+**Object Properties:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/73.png)
+
+
+**Data Properties:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/74.png)
+
+
+**Individuals:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/75.png)
 
 ***
 
@@ -60,11 +84,36 @@ I have taken my dataset and then I have passed the dataset and generated the tri
 
 ### iv.Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program.
 
+I have visualized my ontology using the Webowl pulgin and the below screenshots will also depicts the triplets generated for the dataset.
+
+**Triplets:**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/72.png)
+
+**Knowledge Graph**
+
+
 ***
 
 ### v.Design at least 5 questions and  execute the DL queries with your new knowledge graph
 
-***
+The below mentioned screenshots will depict the questions and answering system that was performed on the ontology that was generated
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/76.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/77.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/78.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/79.png)
+
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/80.png)
+
 
 ### vi.Visualize ontologies and report about your results/observations from the steps 1-5
 
