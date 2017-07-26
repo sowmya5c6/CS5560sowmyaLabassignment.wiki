@@ -41,6 +41,7 @@ SPARQL allows for a query to consist of triple patterns, conjunctions, disjuncti
 
 
 **DL**
+
 The DL Query tab provides a powerful and easy-to-use feature for searching a classified ontology. It comes with the standard distribution of Protégé Desktop (versions 4, 5 and above), both as a tab and also as a view widget that can be positioned into any other tab. The query language (class expression) supported by the plugin is based on the Manchester OWL syntax, a user-friendly syntax for OWL DL that is fundamentally based on collecting all information about a particular class, property, or individual into a single construct, called a frame.
 
 
@@ -90,7 +91,9 @@ I have visualized my ontology using the Webowl pulgin and the below screenshots 
 
 ![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/72.png)
 
-**Knowledge Graph**
+**Knowledge Graph Generation**
+
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/7.png)
 
 
 ***
@@ -117,6 +120,8 @@ The below mentioned screenshots will depict the questions and answering system t
 
 ### vi.Visualize ontologies and report about your results/observations from the steps 1-5
 
+![](https://github.com/sowmya5c6/CS5560sowmyaLabassignment/blob/master/Tutorial7/documentation/8.png)
+
 ***
 
 ## 2.Take Home Question
@@ -128,6 +133,14 @@ The below mentioned screenshots will depict the questions and answering system t
 **b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/**
 
 **c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test data contains 1,874 questions that are unlabeled).**
+
+I have taken the 2 datasets from the domain schools one from stanford data and the other from the Yahoo data and combined them into the single dataset and created the ontology for that.
+
+**Stanford Data representing the Private Schools:**
+
+
+
+**Yahoo Dataset Representing the Education domain:**
 
 ***
 
